@@ -1,0 +1,10 @@
+/home/dx/project/code/build/CMakeFiles/exp_hotness.dir
+/home/dx/project/code/build/CMakeFiles/gen_workload.dir
+/home/dx/project/code/build/CMakeFiles/benchmark.dir
+/home/dx/project/code/build/CMakeFiles/exp_sensitivity.dir
+/home/dx/project/code/build/CMakeFiles/edit_cache.dir
+/home/dx/project/code/build/CMakeFiles/rebuild_cache.dir
+/home/dx/project/code/build/CMakeFiles/list_install_components.dir
+/home/dx/project/code/build/CMakeFiles/install.dir
+/home/dx/project/code/build/CMakeFiles/install/local.dir
+/home/dx/project/code/build/CMakeFiles/install/strip.dir

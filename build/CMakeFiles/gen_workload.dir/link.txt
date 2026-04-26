@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG CMakeFiles/gen_workload.dir/gen_workload.cpp.o -o gen_workload  /usr/lib/x86_64-linux-gnu/libnuma.so 

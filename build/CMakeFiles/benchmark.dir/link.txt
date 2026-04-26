@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG CMakeFiles/benchmark.dir/benchmark.cpp.o -o benchmark  /usr/lib/x86_64-linux-gnu/libnuma.so 

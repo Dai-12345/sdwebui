@@ -1,0 +1,10 @@
+dataset=
+n_keys=499243
+n_queries=200000
+zipf_theta=0.99
+n_segments=499250
+hot_threshold=15.22
+n_hot=404
+hot_pct=0.0008
+median_hot_fraction=0.0469
+cold_drag=0.8294

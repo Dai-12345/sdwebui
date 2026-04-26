@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG CMakeFiles/exp_hotness.dir/exp_hotness_distribution.cpp.o -o exp_hotness  /usr/lib/x86_64-linux-gnu/libnuma.so 
